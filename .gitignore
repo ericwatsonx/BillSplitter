@@ -1,0 +1,12 @@
+.bill-split.json
+AGENTS.md
+.claude
+docs/.DS_Store
+CLAUDE.md
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+dist/
+build/
+*.egg-info/
