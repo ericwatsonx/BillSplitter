@@ -17,5 +17,10 @@ bill-split add-item "Drinks" 12.00 --paid-by Bob --split 1,1
 bill-split summary
 ```
 
-See `docs/USAGE.md` for more.
+Install locally for dev:
 
+```
+python -m pip install -e .
+```
+
+See `docs/USAGE.md` for more.
