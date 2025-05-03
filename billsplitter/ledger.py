@@ -40,6 +40,6 @@ class Ledger:
                 balance[person.name] -= per_share * share
             # payer paid upfront
             balance[it.paid_by] += it.amount
-        # round to cents for display/use
-        return {k: round(v + 0.0000001, 2) for k, v in balance.items()}
-
+        # round to cents for display/use, avoid -0.00
+        rounded = {k: round(v + 0.0000001, 2) for k, v in balance.items()}
+        return {k: (0.0 if abs(val) < 0.005 else val) for k, val in rounded.items()}
