@@ -1,0 +1,5 @@
+# Local stuff I don't want in the main ignore yet
+.venv/
+notes.txt
+.DS_Store
+tmp/
